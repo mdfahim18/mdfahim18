@@ -22105,6 +22105,72 @@
       "visible": true,
       "zIndex": 6,
       "instanceId": "widget_1793095540573_5"
+    },
+    {
+      "instanceId": "widget_2842e8fd-e06a-4983-8af4-fa947128ce28",
+      "widgetId": "social-media",
+      "name": "Social-media Widget",
+      "position": {
+        "x": 0,
+        "y": 578
+      },
+      "size": {
+        "width": 800,
+        "height": 120
+      },
+      "config": {
+        "selectedSocials": [
+          "github",
+          "linkedin",
+          "twitter",
+          "email"
+        ],
+        "socialUrls": {
+          "github": "https://github.com/mdfahim18",
+          "linkedin": "https://www.linkedin.com/in/mahmudulaminfahim/",
+          "twitter": "https://x.com/mahmudulfahim18",
+          "email": "mailto:mahmudulaminfahim@gmail.com"
+        }
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 6
+    },
+    {
+      "instanceId": "widget_261025d9-b0e3-4f33-a0c4-ef1cd5b9ad64",
+      "widgetId": "godprofile-neural",
+      "name": "Godprofile-neural Widget",
+      "position": {
+        "x": 0,
+        "y": 714
+      },
+      "size": {
+        "width": 800,
+        "height": 320
+      },
+      "config": {
+        "accentColor": "#b6a891",
+        "neuralTechs": {
+          "Frontend": [
+            "react",
+            "nextjs",
+            "tailwind"
+          ],
+          "Backend": [
+            "express",
+            "nest",
+            "redis"
+          ],
+          "DevOps": [
+            "git",
+            "linux",
+            "docker"
+          ]
+        }
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 7
     }
   ],
   "globalStyles": {
@@ -22121,7 +22187,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1795633954581_2msyd",
-    "updatedAt": "2026-11-25T19:12:40.132Z"
+    "revision": "rev_1797791780997_jk127",
+    "updatedAt": "2026-12-20T18:36:27.352Z"
   }
 }
