@@ -22133,7 +22133,8 @@
           "docker",
           "redis",
           "nest",
-          "php"
+          "php",
+          "mysql"
         ],
         "customTitle": "[ BACKEND ]",
         "hideBorder": false,
@@ -22188,7 +22189,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1797865721062_chotb",
-    "updatedAt": "2026-12-21T15:08:46.323Z"
+    "revision": "rev_1797866089525_qehff",
+    "updatedAt": "2026-12-21T15:14:53.741Z"
   }
 }
