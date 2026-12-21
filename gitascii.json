@@ -22079,7 +22079,6 @@
           "react",
           "nextjs",
           "tailwind",
-          "vite",
           "bootstrap",
           "sass",
           "redux"
@@ -22126,19 +22125,17 @@
       "config": {
         "selectedTechs": [
           "nodejs",
-          "ts",
           "express",
           "postgres",
           "mongodb",
-          "docker",
           "redis",
           "nest",
-          "php",
           "mysql"
         ],
         "customTitle": "[ BACKEND ]",
         "hideBorder": false,
-        "hideDecorations": false
+        "hideDecorations": false,
+        "perLine": 10
       },
       "locked": false,
       "visible": true,
@@ -22189,7 +22186,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1797866089525_qehff",
-    "updatedAt": "2026-12-21T15:14:53.741Z"
+    "revision": "rev_1797881311809_6z540",
+    "updatedAt": "2026-12-21T19:28:35.243Z"
   }
 }
