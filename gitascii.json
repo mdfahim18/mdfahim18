@@ -22171,36 +22171,6 @@
       "locked": false,
       "visible": true,
       "zIndex": 8
-    },
-    {
-      "instanceId": "widget_315bea70-2093-4c73-9579-0b6845fe69e3",
-      "widgetId": "codeweb-social-badge",
-      "name": "Codeweb-social-badge Widget",
-      "position": {
-        "x": 0,
-        "y": 1094
-      },
-      "size": {
-        "width": 800,
-        "height": 44
-      },
-      "config": {
-        "platforms": [
-          "github",
-          "linkedin",
-          "gmail",
-          "portfolio"
-        ],
-        "label_github": "https://github.com/mdfahim18",
-        "showText": false,
-        "label_linkedin": "https://www.linkedin.com/in/mahmudulaminfahim/",
-        "label_gmail": "mahmudulaminfahim@gmail.com",
-        "label_portfolio": "https://fahim-vscode-portfolio.vercel.app/",
-        "staticMode": false
-      },
-      "locked": false,
-      "visible": true,
-      "zIndex": 9
     }
   ],
   "globalStyles": {
@@ -22216,7 +22186,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1797851826285_9bnno",
-    "updatedAt": "2026-12-21T11:17:09.826Z"
+    "revision": "rev_1797851884505_yq7o6",
+    "updatedAt": "2026-12-21T11:18:07.778Z"
   }
 }
